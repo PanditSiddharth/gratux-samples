@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "samples": [
+    {"id": "calculator", "type": "React Native", "name": "Calculator", "description": "A calculator with live result preview", "path": "react-native/calculator"}
+  ]
+}
