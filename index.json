@@ -1,6 +1,55 @@
 {
   "version": 1,
   "samples": [
-    {"id": "calculator", "type": "React Native", "name": "Calculator", "description": "A calculator with live result preview", "path": "react-native/calculator"}
+    {
+      "id": "calculator",
+      "type": "React Native",
+      "name": "Calculator",
+      "description": "A calculator with live result preview",
+      "path": "react-native/calculator",
+      "category": "react-native"
+    }
+  ],
+  "categories": [
+    {
+      "id": "react-native",
+      "name": "React Native",
+      "note": "Debug builds work on the phone (beta)."
+    },
+    {
+      "id": "expo",
+      "name": "Expo",
+      "note": "Build on the phone is not supported yet."
+    },
+    {
+      "id": "compose",
+      "name": "Kotlin · Jetpack Compose",
+      "note": ""
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "note": ""
+    },
+    {
+      "id": "xml-views",
+      "name": "XML Views",
+      "note": ""
+    },
+    {
+      "id": "flutter",
+      "name": "Flutter · Dart",
+      "note": "Needs a server over SSH."
+    },
+    {
+      "id": "native",
+      "name": "Native C/C++ (NDK)",
+      "note": "Beta on the phone."
+    },
+    {
+      "id": "capacitor",
+      "name": "Capacitor (web apps)",
+      "note": ""
+    }
   ]
 }
